@@ -1,0 +1,31 @@
+{
+  "lists": [
+    {
+      "id": "2930c700-d83a-437e-8952-423deab4e1a3",
+      "title": "to do",
+      "cards": []
+    },
+    {
+      "id": "7c1b34c0-ac11-4d70-a304-4f04efafd358",
+      "title": "in progress",
+      "cards": []
+    },
+    {
+      "id": "51580329-24ee-42be-9652-72a432695aee",
+      "title": "done",
+      "cards": []
+    },
+    {
+      "id": "85159dad-06ca-401b-b6fd-0b7756d8685f",
+      "title": "not in use anymore",
+      "cards": []
+    }
+  ],
+  "archive": {
+    "lists": [],
+    "cards": []
+  },
+  "settings": {
+    "labels": []
+  }
+}
