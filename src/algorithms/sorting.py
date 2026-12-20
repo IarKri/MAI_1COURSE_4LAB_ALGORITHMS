@@ -2,13 +2,26 @@ from .errors import EmptyInputError, InvalidTypeToSortError
 
 
 def bubble_sort(nums):
+    '''
+    Функция сортировки последовательности пузырьком
 
-    if nums == None or nums == []:
+    Attributes:
+        nums: последовательность для сортировки
+
+    Returns:
+        nums: отсортированная исходная последовательность
+
+    Raises:
+        EmptyInputError: пустой ввод
+
+        InvalidTypeToSortError: некорректный ввод
+    '''
+    if nums in (None, []):
         raise EmptyInputError
 
     try:
         for a in range(len(nums)-1):
-            for b in range(0, len(nums) - a - 1):
+            for b in range(len(nums) - a - 1):
                 if nums[b] > nums[b+1]:
                     nums[b], nums[b+1] = nums[b+1], nums[b]
         return nums
@@ -17,8 +30,20 @@ def bubble_sort(nums):
 
 
 def merge_sort(nums):
+    '''
+    Функция сортировки последовательности слиянием подпоследовательностей
 
-    if nums == None or nums == []:
+    Attributes:
+        nums: последовательность для сортировки
+
+    Returns: отсортированная исходная последовательность
+
+    Raises:
+        EmptyInputError: пустой ввод
+
+        InvalidTypeToSortError: некорректный ввод
+    '''
+    if nums in (None, []):
         raise EmptyInputError
 
     try:
@@ -36,7 +61,18 @@ def merge_sort(nums):
 
 
 def merge(left_part, right_part):
+    '''
+    Вспомогательная функция для реализации функции сортировки слиянием
 
+    Attributes:
+        left_part: левая часть последовательности
+
+        right_part: правая часть последовательности
+
+    Returns:
+        result: слитые в упорядоченном порядке правая и левая части
+
+    '''
     result = []
     a = 0
     b = 0

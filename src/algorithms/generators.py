@@ -1,31 +1,46 @@
 import random
 
 
-from .sorting import bubble_sort
 from .constants import (
-    RANDOM_SEED,
-    RANDOM_MIN,
-    RANDOM_MAX,
-    RANDOM_DUPLICATES_MIN,
+    NEARLY_SORTED_STEP,
     RANDOM_DUPLICATES_MAX,
-    NEARLY_SORTED_STEP
+    RANDOM_DUPLICATES_MIN,
+    RANDOM_MAX,
+    RANDOM_MIN,
+    RANDOM_SEED
 )
+from .sorting import bubble_sort
 
 
 def generator_random(size):
+    '''
+    Генератор случайных чисел
+
+    Returns: последовательность случайных чисел
+    '''
 
     random.seed(RANDOM_SEED)
     return [random.randint(RANDOM_MIN, RANDOM_MAX) for i in range(size)]
 
 
 def generator_sorted_random(size):
+    '''
+    Генератор упоряоченных случайных чисел
+
+    Returns: упорядоченная последовательность случайных чисел
+    '''
 
     random.seed(RANDOM_SEED)
     nums = [random.randint(RANDOM_MIN, RANDOM_MAX) for i in range(size)]
-    return (bubble_sort(nums))
+    return bubble_sort(nums)
 
 
 def generator_sorted_in_reverse_random(size):
+    '''
+    Генератор упорядоченных в обратном порядке случайных чисел
+
+    Returns: последовательность упорядоченных в обратном порядке случайных чисел
+    '''
 
     random.seed(RANDOM_SEED)
     nums = bubble_sort([random.randint(RANDOM_MIN, RANDOM_MAX)
@@ -34,12 +49,22 @@ def generator_sorted_in_reverse_random(size):
 
 
 def generator_many_duplicates_random(size):
+    '''
+    Генератор случайных чисел с большим количеством дупликатов
+
+    Returns: последовательность случайных чисел с большим количеством дупликатов
+    '''
 
     random.seed(RANDOM_SEED)
     return [random.randint(RANDOM_DUPLICATES_MIN, RANDOM_DUPLICATES_MAX) for i in range(size)]
 
 
 def generator_close_to_sorted_random(size):
+    '''
+    Генератор почти упоряоченных случайных чисел
+
+    Returns: последовательность почти упорядоченных случайных чисел
+    '''
 
     random.seed(RANDOM_SEED)
     nums = bubble_sort([random.randint(RANDOM_MIN, RANDOM_MAX)

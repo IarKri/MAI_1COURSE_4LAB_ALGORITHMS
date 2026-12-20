@@ -1,27 +1,41 @@
-import time
 import csv
 import statistics
+import time
 
-from .sorting import bubble_sort, merge_sort
-from .generators import (
-    generator_random,
-    generator_sorted_random,
-    generator_sorted_in_reverse_random,
-    generator_many_duplicates_random,
-    generator_close_to_sorted_random
-)
+
 from .constants import (
-    BENCHMARK_SIZES,
-    BENCHMARK_REPS,
     BENCHMARK_OUTPUT_FILE,
+    BENCHMARK_REPS,
+    BENCHMARK_SIZES,
     CSV_COLUMNS
 )
+from .generators import (
+    generator_close_to_sorted_random,
+    generator_many_duplicates_random,
+    generator_random,
+    generator_sorted_in_reverse_random,
+    generator_sorted_random
+)
+from .sorting import bubble_sort, merge_sort
 
 
 def benchmark(sort_function, data, reps=BENCHMARK_REPS):
+    '''
+    Функция реализации benchmark
+
+    Attributes:
+        sort_function: функция сортировки
+
+        data: список для сортировки
+
+        reps: количество повторений
+
+    Returns:
+        statistics.mean(measurements): среднее значение замеров
+    '''
     measurements = []
 
-    for i in range(reps):
+    for _ in range(reps):
         test_data = data.copy()
 
         start = time.perf_counter()
@@ -34,6 +48,9 @@ def benchmark(sort_function, data, reps=BENCHMARK_REPS):
 
 
 def run_benchmark():
+    '''
+    Функция сравнения эффективности сортировок через benchmark
+    '''
     algorithms = {
         "Bubble sort": bubble_sort,
         "Merge sort": merge_sort
@@ -80,6 +97,6 @@ def run_benchmark():
         encoding="utf-8"
     ) as file:
 
-        writer = csv.DictWriter(file, fieldnames=BENCHMARK_OUTPUT_FILE)
+        writer = csv.DictWriter(file, fieldnames=CSV_COLUMNS)
         writer.writeheader()
         writer.writerows(results)
