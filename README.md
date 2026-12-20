@@ -29,6 +29,9 @@
 | Bubble Sort | O(n²)             | O(n²)            |
 | Merge Sort  | O(n log n)        | O(n log n)       |
 
+Bubble Sort - меняет исходный список
+Merge Sort - не меняет исходный список
+
 ### 3. Структура данных Stack
 
 Поддерживаемые операции:

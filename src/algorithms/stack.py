@@ -30,9 +30,12 @@ class Stack:
         '''
         Удаление верхнего элемента из стэка с выводом
 
-        Returns: последний эдемент стэка
+        Returns: последний элемент стэка
         '''
-        return self.items.pop()
+        if self.items:
+            return self.items.pop()
+        else:
+            raise EmptyStackError
 
     def peek(self):
         '''
