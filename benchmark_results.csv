@@ -1,0 +1,31 @@
+Algorithm,Generator,Size,Reps,Spent time in average (sec)
+Bubble sort,Random,100,5,0.00022005997598171235
+Merge sort,Random,100,5,8.196006529033184e-05
+Bubble sort,Sorted,100,5,0.00014340002089738846
+Merge sort,Sorted,100,5,6.120004691183567e-05
+Bubble sort,Reversed sorted,100,5,0.0003007400315254927
+Merge sort,Reversed sorted,100,5,8.793999440968037e-05
+Bubble sort,Duplicates,100,5,0.0002603199798613787
+Merge sort,Duplicates,100,5,7.766000926494599e-05
+Bubble sort,Close to sorted,100,5,0.00013823998160660266
+Merge sort,Close to sorted,100,5,6.417999975383282e-05
+Bubble sort,Random,1000,5,0.025106219947338103
+Merge sort,Random,1000,5,0.001243620039895177
+Bubble sort,Sorted,1000,5,0.013968459982424974
+Merge sort,Sorted,1000,5,0.0007274200208485127
+Bubble sort,Reversed sorted,1000,5,0.029662200016900897
+Merge sort,Reversed sorted,1000,5,0.0007764199748635292
+Bubble sort,Duplicates,1000,5,0.02279957998543978
+Merge sort,Duplicates,1000,5,0.0009721199981868267
+Bubble sort,Close to sorted,1000,5,0.016326180007308722
+Merge sort,Close to sorted,1000,5,0.0007176599930971861
+Bubble sort,Random,10000,5,2.803693120041862
+Merge sort,Random,10000,5,0.019978140015155077
+Bubble sort,Sorted,10000,5,1.7439216199330985
+Merge sort,Sorted,10000,5,0.008617379982024432
+Bubble sort,Reversed sorted,10000,5,3.786394080100581
+Merge sort,Reversed sorted,10000,5,0.009011240070685744
+Bubble sort,Duplicates,10000,5,2.5725181000307202
+Merge sort,Duplicates,10000,5,0.012329879961907864
+Bubble sort,Close to sorted,10000,5,1.5769268800970166
+Merge sort,Close to sorted,10000,5,0.008518200041726232
