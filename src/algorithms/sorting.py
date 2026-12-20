@@ -1,4 +1,4 @@
-from .errors import EmptyInputError, InvalidTypeToSortError
+from .errors import EmptyInputError, InvalidType
 
 
 def bubble_sort(nums):
@@ -16,7 +16,7 @@ def bubble_sort(nums):
 
         InvalidTypeToSortError: некорректный ввод
     '''
-    if nums in (None, []):
+    if nums is None:
         raise EmptyInputError
 
     try:
@@ -26,7 +26,7 @@ def bubble_sort(nums):
                     nums[b], nums[b+1] = nums[b+1], nums[b]
         return nums
     except TypeError:
-        raise InvalidTypeToSortError
+        raise InvalidType
 
 
 def merge_sort(nums):
@@ -43,7 +43,7 @@ def merge_sort(nums):
 
         InvalidTypeToSortError: некорректный ввод
     '''
-    if nums in (None, []):
+    if nums is None:
         raise EmptyInputError
 
     try:
@@ -57,7 +57,7 @@ def merge_sort(nums):
 
         return merge(left_part, right_part)
     except TypeError:
-        raise InvalidTypeToSortError
+        raise InvalidType
 
 
 def merge(left_part, right_part):

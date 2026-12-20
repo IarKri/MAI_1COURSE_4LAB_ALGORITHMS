@@ -1,3 +1,6 @@
+from .errors import EmptyStackError
+
+
 class Stack:
     '''
     Стэк на основе списка
@@ -31,12 +34,14 @@ class Stack:
         '''
         return self.items.pop()
 
-    def pick(self):
+    def peek(self):
         '''
         Вывод последнего элемента стэка
         '''
         if self.items:
             return self.items[-1]
+        else:
+            raise EmptyStackError
 
     def __len__(self):
         '''

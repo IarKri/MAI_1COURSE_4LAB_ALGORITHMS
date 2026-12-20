@@ -1,4 +1,4 @@
-from .errors import FibonacciRecursionNegativeValueError
+from .errors import FibonacciRecursionNegativeValueError, InvalidType
 
 
 def fibonacci_recursion(n):
@@ -14,7 +14,8 @@ def fibonacci_recursion(n):
 
     if n < 0:
         raise FibonacciRecursionNegativeValueError
-
+    if type(n) != int:
+        raise InvalidType
     if n == 0:
         return 0
 
@@ -36,6 +37,8 @@ def fibonacci_iteration(n):
     '''
     if n < 0:
         raise FibonacciRecursionNegativeValueError
+    if type(n) != int:
+        raise InvalidType
 
     a = 0
     b = 1

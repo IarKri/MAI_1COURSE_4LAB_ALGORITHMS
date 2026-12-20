@@ -105,4 +105,5 @@ git clone https://github.com/IarKri/MAI_1COURSE_4LAB_ALGORITHMS
 cd lab_04_algorithms
 python -m venv venv
 venv/Scripts/activate
-pip install -e.
+pip install -e .
+```

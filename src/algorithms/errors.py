@@ -16,15 +16,15 @@ class FibonacciRecursionNegativeValueError(AlgorithmErrors):
         super().__init__("Number of sequence cant be negative")
 
 
-class InvalidTypeToSortError(AlgorithmErrors):
+class InvalidType(AlgorithmErrors):
     '''
-    Класс ошибки инвалидного типа данных для сортировки.
+    Класс ошибки инвалидного типа данных.
 
     Наследуется от AlgorithmErrors
     '''
 
     def __init__(self):
-        super().__init__("Such type of data cant be sorted")
+        super().__init__("Invalid type of data")
 
 
 class EmptyInputError(AlgorithmErrors):
@@ -36,3 +36,15 @@ class EmptyInputError(AlgorithmErrors):
 
     def __init__(self):
         super().__init__("Empty input")
+
+
+class EmptyStackError(AlgorithmErrors):
+    '''
+    Класс ошибки пустого stack
+
+    Наследуется от AlgorithmErrors
+    '''
+
+    def __init__(self):
+        super().__init__("Empty stack")
+

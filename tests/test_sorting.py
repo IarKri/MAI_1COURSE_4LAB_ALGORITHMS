@@ -25,16 +25,14 @@ def test_empty_sequence_input_bubble_sort():
 
     input = []
 
-    with pytest.raises(EmptyInputError):
-        bubble_sort(input)
+    assert bubble_sort(input) == []
 
 
 def test_empty_sequence_input_merge_sort():
 
     input = []
 
-    with pytest.raises(EmptyInputError):
-        merge_sort(input)
+    assert merge_sort(input) == []
 
 
 def test_one_element_input_bubble_sort():
