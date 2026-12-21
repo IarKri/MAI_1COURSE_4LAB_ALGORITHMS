@@ -11,11 +11,12 @@ def fibonacci_recursion(n):
     Returns:
         n-ный член последовательности
     '''
+    if type(n) != int:
+        raise InvalidType
 
     if n < 0:
         raise FibonacciRecursionNegativeValueError
-    if type(n) != int:
-        raise InvalidType
+
     if n == 0:
         return 0
 

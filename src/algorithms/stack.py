@@ -31,6 +31,9 @@ class Stack:
         Удаление верхнего элемента из стэка с выводом
 
         Returns: последний элемент стэка
+
+        Raises:
+            EmptyStackError: Ошибка пустого стэка, если стэк пуст
         '''
         if self.items:
             return self.items.pop()
@@ -40,6 +43,11 @@ class Stack:
     def peek(self):
         '''
         Вывод последнего элемента стэка
+
+        Returns: последний элемент стэка
+
+        Raises:
+            EmptyStackError: Ошибка пустого стэка, если стэк пуст
         '''
         if self.items:
             return self.items[-1]

@@ -14,7 +14,7 @@ def bubble_sort(nums):
     Raises:
         EmptyInputError: пустой ввод
 
-        InvalidTypeToSortError: некорректный ввод
+        InvalidTypeError: некорректный ввод
     '''
     if nums is None:
         raise EmptyInputError
@@ -41,7 +41,7 @@ def merge_sort(nums):
     Raises:
         EmptyInputError: пустой ввод
 
-        InvalidTypeToSortError: некорректный ввод
+        InvalidTypeError: некорректный ввод
     '''
     if nums is None:
         raise EmptyInputError
